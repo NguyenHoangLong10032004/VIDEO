@@ -1,0 +1,6 @@
+{"ten": "hinh-moi", "mau_nhan": "green", "phu_de": "cc",
+ "canh": [
+  {"id": "TR", "tep": "hm_truc", "khong_giong": true, "dai": 8.6, "vao": "cat"},
+  {"id": "MC", "tep": "hm_minh_chung", "khong_giong": true, "dai": 13.2, "vao": "truot"},
+  {"id": "CC", "tep": "hm_cua_cuon", "khong_giong": true, "dai": 8.8, "vao": "truot"}
+ ]}

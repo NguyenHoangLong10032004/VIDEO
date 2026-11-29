@@ -1,0 +1,8 @@
+{
+  "ten": "vi-du-lo-xo-bo-cuc",
+  "mau_nhan": "blue",
+  "canh": [
+    {"id": "LX1", "tep": "lx_lo_xo", "khong_giong": true, "dai": 5.4, "vao": "cat"},
+    {"id": "BC1", "tep": "bc_bo_cuc", "khong_giong": true, "dai": 8.8, "vao": "truot"}
+  ]
+}
