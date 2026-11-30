@@ -1,0 +1,13 @@
+<!-- @dsCard group="Chữ trên khung" height=108 subtitle="Một kiểu cho mọi câu chốt" -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Wix+Madefor+Display:wght@400..800&display=swap">
+<style>
+html,body{margin:0;background:var(--ground,#f1f3f6)}
+.pv{position:relative;width:100%;overflow:hidden;color:var(--ink,#090d19);font-family:var(--font-sans,'Wix Madefor Display',sans-serif)}
+.stage{position:absolute;left:0;top:0;transform-origin:0 0}
+.cap{position:absolute;font-size:24px;font-weight:600;color:var(--ink-45,rgba(9,13,25,.45));white-space:nowrap;transform:translateX(-50%)}
+.capl{font-size:24px;font-weight:600;color:var(--ink-45,rgba(9,13,25,.45));white-space:nowrap}
+</style>
+<div class="pv"><div class="stage" data-w="1000" data-h="200" data-max="0.5" style="width:1000px;height:200px"><div style="position: absolute; left: 500px; top: 100px; width: max-content; transform: translate(-50%, -50%)"><div style="box-sizing: border-box; border: 6px solid var(--accent, #8fbaff); border-radius: 40px; background: var(--card, #fefffe); padding: 20px 48px 24px"><div style="font-family: var(--font-display, 'Wix Madefor Display', sans-serif); font-weight: 600; font-size: 52px; line-height: 1.2; white-space: nowrap; text-align: center"><span style="color: var(--primary, #1871fe)">Không chỉ</span> đọc chữ</div></div></div></div></div>
+<script>(function(){var pv=document.querySelector('.pv'),st=pv.querySelector('.stage'),W=+st.dataset.w,H=+st.dataset.h,MAX=+(st.dataset.max||0.5);
+function fit(){var s=Math.min(MAX,pv.clientWidth/W);st.style.transform='scale('+s+')';pv.style.height=Math.ceil(H*s)+'px';}
+fit();window.addEventListener('resize',fit);})();</script>

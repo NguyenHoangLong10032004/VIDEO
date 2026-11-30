@@ -1,0 +1,7 @@
+{
+  "ten": "vi-du-dien-xuat",
+  "mau_nhan": "blue",
+  "canh": [
+    {"id": "DX1", "tep": "dx_ceo", "khong_giong": true, "dai": 11.0, "vao": "cat"}
+  ]
+}

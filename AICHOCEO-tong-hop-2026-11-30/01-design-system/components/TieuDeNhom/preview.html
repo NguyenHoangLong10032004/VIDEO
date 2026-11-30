@@ -1,0 +1,13 @@
+<!-- @dsCard group="Chữ trên khung" height=103 subtitle="Vùng đầu, chữ 60 px đậm 700" -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Wix+Madefor+Display:wght@400..800&display=swap">
+<style>
+html,body{margin:0;background:var(--ground,#f1f3f6)}
+.pv{position:relative;width:100%;overflow:hidden;color:var(--ink,#090d19);font-family:var(--font-sans,'Wix Madefor Display',sans-serif)}
+.stage{position:absolute;left:0;top:0;transform-origin:0 0}
+.cap{position:absolute;font-size:24px;font-weight:600;color:var(--ink-45,rgba(9,13,25,.45));white-space:nowrap;transform:translateX(-50%)}
+.capl{font-size:24px;font-weight:600;color:var(--ink-45,rgba(9,13,25,.45));white-space:nowrap}
+</style>
+<div class="pv"><div class="stage" data-w="1200" data-h="190" data-max="0.5" style="width:1200px;height:190px"><div style="position: absolute; left: 40px; top: 50px"><div style="display: flex; align-items: center; gap: 26px"><span style="display: inline-flex; width: 84px; height: 84px; box-sizing: border-box; border-radius: 50%; background: var(--accent, #8fbaff); align-items: center; justify-content: center; font-size: 40px; font-weight: 700; flex-shrink: 0">1</span><div style="white-space: nowrap"><span style="font-family: var(--font-display, 'Wix Madefor Display', sans-serif); font-weight: 700; font-size: 60px; line-height: 1.18; color: var(--ink, #090d19)">AI có thể <span style="color: var(--primary, #1871fe)">hiểu</span></span></div></div></div></div></div>
+<script>(function(){var pv=document.querySelector('.pv'),st=pv.querySelector('.stage'),W=+st.dataset.w,H=+st.dataset.h,MAX=+(st.dataset.max||0.5);
+function fit(){var s=Math.min(MAX,pv.clientWidth/W);st.style.transform='scale('+s+')';pv.style.height=Math.ceil(H*s)+'px';}
+fit();window.addEventListener('resize',fit);})();</script>

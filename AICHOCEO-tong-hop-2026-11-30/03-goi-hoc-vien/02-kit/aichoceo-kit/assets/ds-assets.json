@@ -1,0 +1,29 @@
+{
+ "design_system": "https://claude.ai/artifact/34T9ZxUf3dyARfMqakJZhL",
+ "ghi_chu": "Mỗi file: Artifact read, url = design_system, path = id (một lần gọi một file), rồi chép vào assets/characters/<tên> hoặc assets/illustrations/<tên>.",
+ "Characters": {
+  "mascot-hero-t.png": "2fc5321e4d4223d8d2574a8e57f2b66f",
+  "mascot-F01a.png": "00ceb587397c727ea3400e66d084a86f",
+  "mascot-F01b.png": "5bca1e598b9520ca44a7b24a843d2f1a",
+  "mascot-F05.png": "450a00df7e758521e68f1582088cbcdd",
+  "mascot-F37a.png": "695b330bae656aa994e85f1be7ded4ce",
+  "mascot-F37b.png": "96e55dfb3833297c62efc1d6a1d4ef43",
+  "mascot-F52a.png": "20fa7a4bfdbf864ac0d74c52ff24d240",
+  "mascot-F52b.png": "5328356bd6b64a3230cfcd89aa6abdf7",
+  "mascot-F54.png": "3753a3b8d5e4c5b6234adae0d5cca3fe",
+  "portrait-ceo.svg": "b30d34adc132f51f58c58c7a0e91506b",
+  "portrait-developer.svg": "c9187f33aa02106b0cd04059286be200",
+  "portrait-fashion.svg": "07282166bfc0e80e3108ff137b2de695",
+  "portrait-fnb.svg": "1cd75cf3f0c9ab2bd149a5947431cb97",
+  "portrait-marketer.svg": "c58da775a5ac7992129128631010772e",
+  "portrait-operator.svg": "608c98ab57f4eb496aa545cda9fa0efa"
+ },
+ "Illustrations": {
+  "F22_1_dep.jpg": "248c7c9675aa45021a9bc6dd56ef7783",
+  "F22_2_baobi.jpg": "b18675f6140e8a945b79cfecef01728b",
+  "F22_3_banner.jpg": "90c9bcdea33bf9e838a2b3071f2590ee",
+  "F26_goi_A.jpg": "ed5ec84a91bb7edde1dd685ac28eaac3",
+  "F26_hop_A.jpg": "fa1d575a2ba36d89e04ba1f1d1599558",
+  "F29_cuahang_A.jpg": "b618a0ab05b5d63d3e8f1e93a61724f2"
+ }
+}

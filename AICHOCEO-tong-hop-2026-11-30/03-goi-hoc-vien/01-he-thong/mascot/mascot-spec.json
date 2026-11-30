@@ -1,0 +1,335 @@
+{
+ "ten": "Mascot AI cho CEO",
+ "ban": 2,
+ "chot": "2026-11-30",
+ "anh_chuan": "mascot-master.png",
+ "nguon": "design system AI for CEO, mascot-hero-t.png",
+ "bo_phan": [
+  "bong_den_cau",
+  "can_anten_1",
+  "mu_xanh_mat_na_trang_nap_tai",
+  "mat_vien_thuoc_navy_khong_mieng",
+  "than_trung_yem_U_chu_S_dung",
+  "vai_cau_vang_ong_xanh_ngan_cang_C_trang"
+ ],
+ "ti_le": {
+  "bong_den_va_anten": 0.18,
+  "dau": 0.45,
+  "than_ca_vom": 0.37,
+  "ngang_dau_tren_ngang_than": 1.5,
+  "duong_kinh_bong_den_tren_ngang_dau": 0.25,
+  "cao_tong_tinh_bang_cao_dau": 2.2
+ },
+ "do_tren_anh_goc_px": {
+  "khung": [
+   1254,
+   1254
+  ],
+  "dinh_bong_den_y": 103,
+  "dinh_mu_y": 262,
+  "day_mu_y": 656,
+  "day_vom_y": 965,
+  "mu_x": [
+   333,
+   862
+  ],
+  "than_x": [
+   437,
+   790
+  ]
+ },
+ "mau": {
+  "xanh": "#1871FE",
+  "xanh_toi": "#0A57DB",
+  "xanh_sang": "#4F95F2",
+  "trang": "#EEF2FA",
+  "trang_bong": "#C0D1F1",
+  "vang": "#F8B42F",
+  "vang_sang": "#FEE371",
+  "tia": "#FDAF07",
+  "mat": "#1B3C8D"
+ },
+ "ti_le_mau": {
+  "trang": 0.55,
+  "xanh": 0.33,
+  "vang": 0.07,
+  "navy": 0.04
+ },
+ "mat": [
+  "normal",
+  "happy",
+  "surprised",
+  "thinking",
+  "worried",
+  "blink (chỉ trong phim)"
+ ],
+ "bong_den": {
+  "off": "không tia",
+  "on": "4 tia ngắn",
+  "bright": "4 tia dài + quầng"
+ },
+ "khung_pose_ban_giao": {
+  "canvas": [
+   2048,
+   2048
+  ],
+  "cao_mascot_px": 1500,
+  "nen": "trong suốt",
+  "bong_do": "bỏ, kit tự vẽ"
+ },
+ "pose": [
+  {
+   "ma": "P01",
+   "ten": "chuan",
+   "viec": "Mặc định",
+   "mat": "normal",
+   "bong_den": "on",
+   "file": "mascot-master.png"
+  },
+  {
+   "ma": "P02",
+   "ten": "chi-phai",
+   "viec": "Trình bày thứ bên phải",
+   "mat": "normal",
+   "bong_den": "on",
+   "so_do": "pose-02-chi-phai.png",
+   "file": "mascot-pose-02-chi-phai.png",
+   "trang_thai": "AD duyệt 30/11/2026",
+   "file_duyet": "mascot-pose-02-chi-phai.png",
+   "bong_den_tam": [
+    0.423,
+    0.166
+   ]
+  },
+  {
+   "ma": "P03",
+   "ten": "chi-trai",
+   "viec": "Trình bày thứ bên trái",
+   "mat": "normal",
+   "bong_den": "on",
+   "so_do": "pose-03-chi-trai.png",
+   "file": "mascot-pose-03-chi-trai.png",
+   "trang_thai": "AD duyệt 30/11/2026",
+   "file_duyet": "mascot-pose-03-chi-trai.png",
+   "bong_den_tam": [
+    0.56,
+    0.182
+   ]
+  },
+  {
+   "ma": "P04",
+   "ten": "moi-xem",
+   "viec": "Mở checklist, kết quả",
+   "mat": "happy",
+   "bong_den": "on",
+   "so_do": "pose-04-moi-xem.png",
+   "file": "mascot-pose-04-moi-xem.png",
+   "trang_thai": "AD duyệt 30/11/2026",
+   "file_duyet": "mascot-pose-04-moi-xem.png",
+   "bong_den_tam": [
+    0.501,
+    0.21
+   ]
+  },
+  {
+   "ma": "P05",
+   "ten": "hoi",
+   "viec": "Hỏi thay học viên",
+   "mat": "normal",
+   "bong_den": "on",
+   "so_do": "pose-05-hoi.png",
+   "file": "mascot-pose-05-hoi.png",
+   "trang_thai": "AD duyệt 30/11/2026",
+   "file_duyet": "mascot-pose-05-hoi.png",
+   "bong_den_tam": [
+    0.498,
+    0.188
+   ]
+  },
+  {
+   "ma": "P06",
+   "ten": "suy-ngam",
+   "viec": "Nhắc dừng suy ngẫm",
+   "mat": "thinking",
+   "bong_den": "off",
+   "so_do": "pose-06-suy-ngam.png",
+   "file": "mascot-pose-06-suy-ngam.png",
+   "trang_thai": "AD duyệt 30/11/2026",
+   "file_duyet": "mascot-pose-06-suy-ngam.png",
+   "bong_den_tam": [
+    0.491,
+    0.141
+   ]
+  },
+  {
+   "ma": "P07",
+   "ten": "khoan-da",
+   "viec": "Nhắc dừng",
+   "mat": "normal",
+   "bong_den": "on",
+   "so_do": "pose-07-khoan-da.png",
+   "file": "mascot-pose-07-khoan-da.png",
+   "trang_thai": "AD duyệt 30/11/2026",
+   "file_duyet": "mascot-pose-07-khoan-da.png",
+   "bong_den_tam": [
+    0.457,
+    0.171
+   ],
+   "ghi_chu": "AD giữ bản hiện tại: tay giơ cao, đọc như gọi chú ý hơn là khoan đã."
+  },
+  {
+   "ma": "P08",
+   "ten": "y-tuong",
+   "viec": "Nhận ra, có ý",
+   "mat": "surprised",
+   "bong_den": "bright",
+   "so_do": "pose-08-y-tuong.png",
+   "file": "mascot-pose-08-y-tuong.png",
+   "trang_thai": "AD duyệt 30/11/2026",
+   "file_duyet": "mascot-pose-08-y-tuong.png",
+   "bong_den_tam": [
+    0.487,
+    0.225
+   ]
+  },
+  {
+   "ma": "P09",
+   "ten": "dua-checklist",
+   "viec": "Đưa checklist",
+   "mat": "happy",
+   "bong_den": "on",
+   "so_do": "pose-09-dua-checklist.png",
+   "file": "mascot-pose-09-dua-checklist.png",
+   "trang_thai": "AD duyệt 30/11/2026",
+   "file_duyet": "mascot-pose-09-dua-checklist.png",
+   "bong_den_tam": [
+    0.47,
+    0.164
+   ]
+  },
+  {
+   "ma": "P10",
+   "ten": "tich-checklist",
+   "viec": "Đánh dấu checklist",
+   "mat": "normal",
+   "bong_den": "on",
+   "so_do": "pose-10-tich-checklist.png",
+   "file": "mascot-pose-10-tich-checklist.png",
+   "trang_thai": "AD duyệt 30/11/2026",
+   "file_duyet": "mascot-pose-10-tich-checklist.png",
+   "bong_den_tam": [
+    0.441,
+    0.169
+   ]
+  },
+  {
+   "ma": "P11",
+   "ten": "giao-nhiem-vu",
+   "viec": "Giao nhiệm vụ",
+   "mat": "happy",
+   "bong_den": "on",
+   "so_do": "pose-11-giao-nhiem-vu.png",
+   "file": "mascot-pose-11-giao-nhiem-vu.png",
+   "trang_thai": "AD duyệt 30/11/2026",
+   "file_duyet": "mascot-pose-11-giao-nhiem-vu.png",
+   "bong_den_tam": [
+    0.448,
+    0.207
+   ]
+  },
+  {
+   "ma": "P12",
+   "ten": "an-mung",
+   "viec": "Kết nhịp, hoàn thành",
+   "mat": "happy",
+   "bong_den": "bright",
+   "so_do": "pose-12-an-mung.png",
+   "file": "mascot-pose-12-an-mung.png",
+   "trang_thai": "AD duyệt 30/11/2026",
+   "file_duyet": "mascot-pose-12-an-mung.png",
+   "bong_den_tam": [
+    0.46,
+    0.228
+   ]
+  },
+  {
+   "ma": "P13",
+   "ten": "dong-y",
+   "viec": "Khen, đồng ý",
+   "mat": "happy",
+   "bong_den": "on",
+   "so_do": "pose-13-dong-y.png",
+   "file": "mascot-pose-13-dong-y.png",
+   "trang_thai": "AD duyệt 30/11/2026",
+   "file_duyet": "mascot-pose-13-dong-y.png",
+   "bong_den_tam": [
+    0.459,
+    0.165
+   ]
+  },
+  {
+   "ma": "P14",
+   "ten": "lo-ngai",
+   "viec": "Lỗi có thể có",
+   "mat": "worried",
+   "bong_den": "off",
+   "so_do": "pose-14-lo-ngai.png",
+   "file": "mascot-pose-14-lo-ngai.png",
+   "trang_thai": "AD duyệt 30/11/2026",
+   "file_duyet": "mascot-pose-14-lo-ngai.png",
+   "bong_den_tam": [
+    0.479,
+    0.163
+   ]
+  },
+  {
+   "ma": "P15",
+   "ten": "bay-len",
+   "viec": "Vào khung từ mép dưới",
+   "mat": "surprised",
+   "bong_den": "on",
+   "so_do": "pose-15-bay-len.png",
+   "file": "mascot-pose-15-bay-len.png",
+   "trang_thai": "AD duyệt 30/11/2026",
+   "file_duyet": "mascot-pose-15-bay-len.png",
+   "bong_den_tam": [
+    0.481,
+    0.171
+   ]
+  },
+  {
+   "ma": "P16",
+   "ten": "lang-nghe",
+   "viec": "Lắng nghe chuyên gia, CEO",
+   "mat": "normal",
+   "bong_den": "off",
+   "so_do": "pose-16-lang-nghe.png",
+   "file": "mascot-pose-16-lang-nghe.png",
+   "trang_thai": "AD duyệt 30/11/2026",
+   "file_duyet": "mascot-pose-16-lang-nghe.png",
+   "bong_den_tam": [
+    0.522,
+    0.157
+   ]
+  }
+ ],
+ "khong_bao_gio": [
+  "miệng",
+  "chân",
+  "ngón tay",
+  "khuỷu tay",
+  "bóng đèn dẹt",
+  "đổi số tia",
+  "lật ngang ảnh",
+  "chữ khác ngoài S",
+  "quần áo, phụ kiện",
+  "nét viền, hoạt hình phẳng",
+  "đứng trên đất",
+  "nền xanh dương"
+ ],
+ "bang_bieu_cam_va_xoay": {
+  "T1": "turnaround: front, three-quarter, side, back (AD duyệt 30/11)",
+  "T2": "5 biểu cảm: normal, happy, surprised, thinking, worried (AD duyệt 30/11)"
+ },
+ "character_sheet_v2": "mascot-character-sheet-v2.png"
+}

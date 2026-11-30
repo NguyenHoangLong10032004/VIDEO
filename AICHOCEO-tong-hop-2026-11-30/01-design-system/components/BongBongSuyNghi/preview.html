@@ -1,0 +1,13 @@
+<!-- @dsCard group="Thẻ đặc biệt" height=297 subtitle="Câu hỏi CEO tự đặt ra" -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Wix+Madefor+Display:wght@400..800&display=swap">
+<style>
+html,body{margin:0;background:var(--ground,#f1f3f6)}
+.pv{position:relative;width:100%;overflow:hidden;color:var(--ink,#090d19);font-family:var(--font-sans,'Wix Madefor Display',sans-serif)}
+.stage{position:absolute;left:0;top:0;transform-origin:0 0}
+.cap{position:absolute;font-size:24px;font-weight:600;color:var(--ink-45,rgba(9,13,25,.45));white-space:nowrap;transform:translateX(-50%)}
+.capl{font-size:24px;font-weight:600;color:var(--ink-45,rgba(9,13,25,.45));white-space:nowrap}
+</style>
+<div class="pv"><div class="stage" data-w="1300" data-h="690" data-max="0.42" style="width:1300px;height:690px"><div style="position: absolute; left: 110px; top: 230px"><img src="/_blob/b30d34adc132f51f58c58c7a0e91506b" alt="CEO, chân dung style B" style="display: block; width: 300px; height: 450px"></div><div style="position: absolute; left: 323px; top: 229px"><div style="width: 14px; height: 14px; box-sizing: border-box; border-radius: 50%; border: 3px solid var(--line, #dbddde); background: var(--card, #fefffe)"></div></div><div style="position: absolute; left: 340px; top: 196px"><div style="width: 20px; height: 20px; box-sizing: border-box; border-radius: 50%; border: 3px solid var(--line, #dbddde); background: var(--card, #fefffe)"></div></div><div style="position: absolute; left: 364px; top: 156px"><div style="width: 28px; height: 28px; box-sizing: border-box; border-radius: 50%; border: 3px solid var(--line, #dbddde); background: var(--card, #fefffe)"></div></div><div style="position: absolute; left: 400px; top: 30px"><div style="box-sizing: border-box; border: 3px solid var(--line, #dbddde); border-radius: 46px; background: var(--card, #fefffe); padding: 30px 44px 34px; font-family: var(--font-display, 'Wix Madefor Display', sans-serif); font-weight: 600; font-size: 60px; line-height: 1.2; white-space: nowrap">Việc nào giao được cho AI?</div></div></div></div>
+<script>(function(){var pv=document.querySelector('.pv'),st=pv.querySelector('.stage'),W=+st.dataset.w,H=+st.dataset.h,MAX=+(st.dataset.max||0.5);
+function fit(){var s=Math.min(MAX,pv.clientWidth/W);st.style.transform='scale('+s+')';pv.style.height=Math.ceil(H*s)+'px';}
+fit();window.addEventListener('resize',fit);})();</script>

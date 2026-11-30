@@ -1,0 +1,35 @@
+<!-- @dsCard height=320 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400..800&display=swap">
+<style>
+html,body{margin:0;background:var(--ground,#f1f3f6)}
+.cv{position:relative;width:960px;height:320px;overflow:hidden;background:var(--ground,#f1f3f6)}
+.cv svg{position:absolute;left:0;top:0}
+.primary{fill:var(--primary,#1871fe)}
+.light{fill:var(--primary-light,#8fbaff)}
+.ink{fill:var(--ink,#090d19)}
+.card{fill:var(--card,#fefffe)}
+.green{fill:var(--green,#3bd99f)}
+.r-card{rx:var(--radius-card,40px)}
+.r-step{rx:17px}
+.dim{opacity:var(--opacity-dim,.45)}
+.name{position:absolute;left:40px;bottom:64px;margin:0;font-family:var(--font-display,'Wix Madefor Display',sans-serif);font-weight:700;font-size:104px;line-height:.95;letter-spacing:-0.01em;color:var(--ink,#090d19)}
+.tag{position:absolute;left:42px;bottom:34px;margin:0;font-family:var(--font-sans,'Wix Madefor Display',sans-serif);font-size:14px;color:var(--ink-70,rgba(9,13,25,.7));max-width:440px}
+</style>
+<div class="cv">
+<svg width="960" height="320" viewBox="0 0 960 320" aria-hidden="true">
+<!-- blocks: primary 220x320 (bleeds bottom), ink 260x180 (bleeds top/right), primary-light 260x200 (bleeds right/bottom); corners radius-card 40
+     arrangement: one tall slab with two satellites stacked on the right, bleeding off top, right and bottom edges, all right of x 480
+     pattern: discs and pills (soft, large radii; the AI dot is the brand's one figure, step cards are pills); the disc is the AI dot cut from primary on primary-light, three card-coloured step pills on ink
+     scales: radius-card 40, radius-pill (pills 150x34, rx 17), grid-gutter 40 between blocks' starts -->
+<rect class="primary r-card" x="500" y="40" width="220" height="320"/>
+<rect class="ink r-card" x="740" y="-40" width="260" height="180"/>
+<rect class="light r-card" x="740" y="160" width="260" height="200"/>
+<rect class="card r-step" x="780" y="22" width="150" height="34"/>
+<rect class="card r-step" x="780" y="66" width="120" height="34"/>
+<rect class="card r-step dim" x="780" y="110" width="90" height="34"/>
+<circle class="primary" cx="880" cy="250" r="56"/>
+<circle class="green" cx="610" cy="96" r="18"/>
+</svg>
+<p class="name">AI for<br>CEO</p>
+<p class="tag">Bộ nhận diện cho video bài giảng của khóa AI cho CEO</p>
+</div>

@@ -1,0 +1,7 @@
+{
+  "ten": "kiem-tra-bo-kiem",
+  "mau_nhan": "blue",
+  "canh": [
+    {"id": "KT1", "tep": "kt_loi", "khong_giong": true, "dai": 9.4, "vao": "cat"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "ten": "vi-du-shader",
+  "mau_nhan": "blue",
+  "canh": [
+    {"id": "CA1", "tep": "ca_cham_ai", "khong_giong": true, "dai": 6.2, "vao": "cat"},
+    {"id": "TG1", "tep": "tg_tach_gop", "khong_giong": true, "dai": 5.6, "vao": "truot"}
+  ]
+}

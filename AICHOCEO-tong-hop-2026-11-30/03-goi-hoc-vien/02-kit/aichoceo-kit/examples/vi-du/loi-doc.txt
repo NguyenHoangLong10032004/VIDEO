@@ -1,0 +1,5 @@
+Mỗi tuần, anh chị nhận một báo cáo doanh số của mười hai cửa hàng. Câu hỏi là: việc này có nên giao cho AI?
+
+Ở mức cao nhất, AI nhận một mục tiêu, tự xác định các bước cần làm, dùng công cụ và thực hiện trong phạm vi được cho phép.
+
+Trước khi giao, hãy tự hỏi: AI nên được phép làm đến đâu?

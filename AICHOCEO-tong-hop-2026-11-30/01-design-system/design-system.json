@@ -1,0 +1,518 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-03T07:29:04Z"
+ },
+ "title": "AI for CEO",
+ "namespace": "AIforCEO",
+ "libraries": [],
+ "sections": {},
+ "groups": [
+  "Icons",
+  "Characters",
+  "Illustrations",
+  "Guides"
+ ],
+ "assetGroups": {
+  "Icons": {
+   "name": "Icons",
+   "tile": "s",
+   "order": [
+    "article.svg",
+    "autorenew.svg",
+    "build.svg",
+    "building.svg",
+    "calendar_month.svg",
+    "call_split.svg",
+    "chat.svg",
+    "checkroom.svg",
+    "clapper.svg",
+    "coffee.svg",
+    "coin.svg",
+    "contacts.svg",
+    "database.svg",
+    "description.svg",
+    "draw.svg",
+    "edit.svg",
+    "extension.svg",
+    "flag.svg",
+    "gear.svg",
+    "graphic_eq.svg",
+    "help.svg",
+    "image.svg",
+    "inventory_2.svg",
+    "laptop.svg",
+    "lock.svg",
+    "mail.svg",
+    "menu.svg",
+    "menu_book.svg",
+    "photo_frame.svg",
+    "podium.svg",
+    "push_pin.svg",
+    "schedule.svg",
+    "search.svg",
+    "signpost.svg",
+    "slideshow.svg",
+    "smart_button.svg",
+    "table_chart.svg",
+    "table_rows.svg",
+    "theaters.svg",
+    "videocam.svg",
+    "visibility.svg",
+    "web_asset.svg",
+    "warning.svg"
+   ],
+   "files": {
+    "article.svg": {
+     "name": "article.svg",
+     "blob": "9460c6aed3cb0c8c4f1d08f45e3a62cd",
+     "size": 668,
+     "type": "image/svg+xml"
+    },
+    "autorenew.svg": {
+     "name": "autorenew.svg",
+     "blob": "237648844d7951cc0596bc2b50d6af84",
+     "size": 631,
+     "type": "image/svg+xml"
+    },
+    "build.svg": {
+     "name": "build.svg",
+     "blob": "4bcab6a8b25d84b3a0af8a261f006ee2",
+     "size": 620,
+     "type": "image/svg+xml"
+    },
+    "building.svg": {
+     "name": "building.svg",
+     "blob": "24f94504adaa3e98f92f8e8422f13b1b",
+     "size": 898,
+     "type": "image/svg+xml"
+    },
+    "calendar_month.svg": {
+     "name": "calendar_month.svg",
+     "blob": "cbe4229ae1f3a8bf4fd277bfdeb0ecd4",
+     "size": 984,
+     "type": "image/svg+xml"
+    },
+    "call_split.svg": {
+     "name": "call_split.svg",
+     "blob": "161f637331d3c44836a82d98438164af",
+     "size": 636,
+     "type": "image/svg+xml"
+    },
+    "chat.svg": {
+     "name": "chat.svg",
+     "blob": "4bb6f64c197ef1840a165b1dbb7075e8",
+     "size": 632,
+     "type": "image/svg+xml"
+    },
+    "checkroom.svg": {
+     "name": "checkroom.svg",
+     "blob": "68a97218e849075c90c9a944c7d2c0c7",
+     "size": 431,
+     "type": "image/svg+xml"
+    },
+    "clapper.svg": {
+     "name": "clapper.svg",
+     "blob": "70afa1ef04cc7b82a60752fb509e933f",
+     "size": 890,
+     "type": "image/svg+xml"
+    },
+    "coffee.svg": {
+     "name": "coffee.svg",
+     "blob": "d533de30fd321f28e21d4dc3ea9bb8c7",
+     "size": 409,
+     "type": "image/svg+xml"
+    },
+    "coin.svg": {
+     "name": "coin.svg",
+     "blob": "bce5172429dad82a592aaca78f726537",
+     "size": 405,
+     "type": "image/svg+xml"
+    },
+    "contacts.svg": {
+     "name": "contacts.svg",
+     "blob": "56f25a97f57e4f2625281c96c064e46f",
+     "size": 525,
+     "type": "image/svg+xml"
+    },
+    "database.svg": {
+     "name": "database.svg",
+     "blob": "218806df07234f4b1d37c4b067ebb7b3",
+     "size": 515,
+     "type": "image/svg+xml"
+    },
+    "description.svg": {
+     "name": "description.svg",
+     "blob": "4f6bba9b7b1824098c0ed646fbe94dbd",
+     "size": 589,
+     "type": "image/svg+xml"
+    },
+    "draw.svg": {
+     "name": "draw.svg",
+     "blob": "42ddd7c80625a01f38c6332c761f2847",
+     "size": 754,
+     "type": "image/svg+xml"
+    },
+    "edit.svg": {
+     "name": "edit.svg",
+     "blob": "cb110f7137bf37f21f4eb3abf4a58adc",
+     "size": 506,
+     "type": "image/svg+xml"
+    },
+    "extension.svg": {
+     "name": "extension.svg",
+     "blob": "4805eed85893c53f1feb94a3683d4671",
+     "size": 568,
+     "type": "image/svg+xml"
+    },
+    "flag.svg": {
+     "name": "flag.svg",
+     "blob": "90224f36873c22e6b385459774402dfc",
+     "size": 340,
+     "type": "image/svg+xml"
+    },
+    "gear.svg": {
+     "name": "gear.svg",
+     "blob": "e23c0c68ef1bb8abe8c1658deecf1830",
+     "size": 1252,
+     "type": "image/svg+xml"
+    },
+    "graphic_eq.svg": {
+     "name": "graphic_eq.svg",
+     "blob": "ed2f15eedd8f17036ceb4dab62d65d81",
+     "size": 553,
+     "type": "image/svg+xml"
+    },
+    "help.svg": {
+     "name": "help.svg",
+     "blob": "c1f41633fb493143b5bfb63f6b2c764b",
+     "size": 394,
+     "type": "image/svg+xml"
+    },
+    "image.svg": {
+     "name": "image.svg",
+     "blob": "a57cf893e667dc2c505032974197e6c2",
+     "size": 472,
+     "type": "image/svg+xml"
+    },
+    "inventory_2.svg": {
+     "name": "inventory_2.svg",
+     "blob": "ee283ed058a9759129bed6c1994e4cb7",
+     "size": 539,
+     "type": "image/svg+xml"
+    },
+    "laptop.svg": {
+     "name": "laptop.svg",
+     "blob": "e1b13be924998ad571ec6baa5cd99a78",
+     "size": 395,
+     "type": "image/svg+xml"
+    },
+    "lock.svg": {
+     "name": "lock.svg",
+     "blob": "e0d67f2f267fc33d5ef25574a93879cf",
+     "size": 459,
+     "type": "image/svg+xml"
+    },
+    "mail.svg": {
+     "name": "mail.svg",
+     "blob": "d36b7beba6aab7df43b54f8a6b94ef98",
+     "size": 321,
+     "type": "image/svg+xml"
+    },
+    "menu.svg": {
+     "name": "menu.svg",
+     "blob": "6c1106035e398e24ebbd48fcfd4aa568",
+     "size": 721,
+     "type": "image/svg+xml"
+    },
+    "menu_book.svg": {
+     "name": "menu_book.svg",
+     "blob": "350c77894fae87c210ca404b6de0250d",
+     "size": 865,
+     "type": "image/svg+xml"
+    },
+    "photo_frame.svg": {
+     "name": "photo_frame.svg",
+     "blob": "0247927ef509c154c501a83fd628614a",
+     "size": 436,
+     "type": "image/svg+xml"
+    },
+    "podium.svg": {
+     "name": "podium.svg",
+     "blob": "6037dff776eeeb0363c4e71da87b07bf",
+     "size": 526,
+     "type": "image/svg+xml"
+    },
+    "push_pin.svg": {
+     "name": "push_pin.svg",
+     "blob": "7d58cc841abcaa633c4c42ef15d0b6bc",
+     "size": 371,
+     "type": "image/svg+xml"
+    },
+    "schedule.svg": {
+     "name": "schedule.svg",
+     "blob": "16a2e5ac4384b1264e6e68c73ce87f93",
+     "size": 495,
+     "type": "image/svg+xml"
+    },
+    "search.svg": {
+     "name": "search.svg",
+     "blob": "3243330e70ceeb72c6050bed0d07a74f",
+     "size": 437,
+     "type": "image/svg+xml"
+    },
+    "signpost.svg": {
+     "name": "signpost.svg",
+     "blob": "5683595e447cf2bbba78f2aef0ef80f2",
+     "size": 509,
+     "type": "image/svg+xml"
+    },
+    "slideshow.svg": {
+     "name": "slideshow.svg",
+     "blob": "9012bcc98ff4019470355f1fb2d8e6b0",
+     "size": 738,
+     "type": "image/svg+xml"
+    },
+    "smart_button.svg": {
+     "name": "smart_button.svg",
+     "blob": "9d617a86df4c460681d58e4f9198fedf",
+     "size": 464,
+     "type": "image/svg+xml"
+    },
+    "table_chart.svg": {
+     "name": "table_chart.svg",
+     "blob": "b297915b753de33e23391ad814c8f009",
+     "size": 635,
+     "type": "image/svg+xml"
+    },
+    "table_rows.svg": {
+     "name": "table_rows.svg",
+     "blob": "8ae1a4abae7106442bdc9b866d161438",
+     "size": 543,
+     "type": "image/svg+xml"
+    },
+    "theaters.svg": {
+     "name": "theaters.svg",
+     "blob": "c4fe442f622c732e45d5eeb9e5841d8b",
+     "size": 1067,
+     "type": "image/svg+xml"
+    },
+    "videocam.svg": {
+     "name": "videocam.svg",
+     "blob": "8d3a56f8265c12d8973925c5057c7586",
+     "size": 354,
+     "type": "image/svg+xml"
+    },
+    "visibility.svg": {
+     "name": "visibility.svg",
+     "blob": "79c61e58dbb83290ffbbfc323ebd8f9d",
+     "size": 342,
+     "type": "image/svg+xml"
+    },
+    "web_asset.svg": {
+     "name": "web_asset.svg",
+     "blob": "5fd8931e2a6af9374306ac910cd1f86b",
+     "size": 754,
+     "type": "image/svg+xml"
+    },
+    "warning.svg": {
+     "name": "warning.svg",
+     "blob": "b772070f7bf8e56d75223ceed3582ec3",
+     "size": 363,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Characters": {
+   "name": "Characters",
+   "tile": "l",
+   "order": [
+    "mascot-hero-t.png",
+    "mascot-F01a.png",
+    "mascot-F01b.png",
+    "mascot-F05.png",
+    "mascot-F37a.png",
+    "mascot-F37b.png",
+    "mascot-F52a.png",
+    "mascot-F52b.png",
+    "mascot-F54.png",
+    "portrait-ceo.svg",
+    "portrait-developer.svg",
+    "portrait-fashion.svg",
+    "portrait-fnb.svg",
+    "portrait-marketer.svg",
+    "portrait-operator.svg"
+   ],
+   "files": {
+    "mascot-hero-t.png": {
+     "name": "mascot-hero-t.png",
+     "blob": "2fc5321e4d4223d8d2574a8e57f2b66f",
+     "size": 1208115,
+     "type": "image/png"
+    },
+    "mascot-F01a.png": {
+     "name": "mascot-F01a.png",
+     "blob": "00ceb587397c727ea3400e66d084a86f",
+     "size": 1242177,
+     "type": "image/png"
+    },
+    "mascot-F01b.png": {
+     "name": "mascot-F01b.png",
+     "blob": "5bca1e598b9520ca44a7b24a843d2f1a",
+     "size": 1494384,
+     "type": "image/png"
+    },
+    "mascot-F05.png": {
+     "name": "mascot-F05.png",
+     "blob": "450a00df7e758521e68f1582088cbcdd",
+     "size": 1492181,
+     "type": "image/png"
+    },
+    "mascot-F37a.png": {
+     "name": "mascot-F37a.png",
+     "blob": "695b330bae656aa994e85f1be7ded4ce",
+     "size": 1486490,
+     "type": "image/png"
+    },
+    "mascot-F37b.png": {
+     "name": "mascot-F37b.png",
+     "blob": "96e55dfb3833297c62efc1d6a1d4ef43",
+     "size": 1485065,
+     "type": "image/png"
+    },
+    "mascot-F52a.png": {
+     "name": "mascot-F52a.png",
+     "blob": "20fa7a4bfdbf864ac0d74c52ff24d240",
+     "size": 1492345,
+     "type": "image/png"
+    },
+    "mascot-F52b.png": {
+     "name": "mascot-F52b.png",
+     "blob": "5328356bd6b64a3230cfcd89aa6abdf7",
+     "size": 1492348,
+     "type": "image/png"
+    },
+    "mascot-F54.png": {
+     "name": "mascot-F54.png",
+     "blob": "3753a3b8d5e4c5b6234adae0d5cca3fe",
+     "size": 1506731,
+     "type": "image/png"
+    },
+    "portrait-ceo.svg": {
+     "name": "portrait-ceo.svg",
+     "blob": "b30d34adc132f51f58c58c7a0e91506b",
+     "size": 74021,
+     "type": "image/svg+xml"
+    },
+    "portrait-developer.svg": {
+     "name": "portrait-developer.svg",
+     "blob": "c9187f33aa02106b0cd04059286be200",
+     "size": 123403,
+     "type": "image/svg+xml"
+    },
+    "portrait-fashion.svg": {
+     "name": "portrait-fashion.svg",
+     "blob": "07282166bfc0e80e3108ff137b2de695",
+     "size": 68493,
+     "type": "image/svg+xml"
+    },
+    "portrait-fnb.svg": {
+     "name": "portrait-fnb.svg",
+     "blob": "1cd75cf3f0c9ab2bd149a5947431cb97",
+     "size": 60235,
+     "type": "image/svg+xml"
+    },
+    "portrait-marketer.svg": {
+     "name": "portrait-marketer.svg",
+     "blob": "c58da775a5ac7992129128631010772e",
+     "size": 61361,
+     "type": "image/svg+xml"
+    },
+    "portrait-operator.svg": {
+     "name": "portrait-operator.svg",
+     "blob": "608c98ab57f4eb496aa545cda9fa0efa",
+     "size": 70012,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Illustrations": {
+   "name": "Illustrations",
+   "tile": "l",
+   "order": [
+    "F22_2_baobi.jpg",
+    "F22_3_banner.jpg",
+    "F26_goi_A.jpg",
+    "F26_hop_A.jpg",
+    "F29_cuahang_A.jpg",
+    "F22_1_dep.jpg"
+   ],
+   "files": {
+    "F22_2_baobi.jpg": {
+     "name": "F22_2_baobi.jpg",
+     "blob": "b18675f6140e8a945b79cfecef01728b",
+     "size": 60198,
+     "type": "image/jpeg"
+    },
+    "F22_3_banner.jpg": {
+     "name": "F22_3_banner.jpg",
+     "blob": "90c9bcdea33bf9e838a2b3071f2590ee",
+     "size": 63977,
+     "type": "image/jpeg"
+    },
+    "F26_goi_A.jpg": {
+     "name": "F26_goi_A.jpg",
+     "blob": "ed5ec84a91bb7edde1dd685ac28eaac3",
+     "size": 44572,
+     "type": "image/jpeg"
+    },
+    "F26_hop_A.jpg": {
+     "name": "F26_hop_A.jpg",
+     "blob": "fa1d575a2ba36d89e04ba1f1d1599558",
+     "size": 65763,
+     "type": "image/jpeg"
+    },
+    "F29_cuahang_A.jpg": {
+     "name": "F29_cuahang_A.jpg",
+     "blob": "b618a0ab05b5d63d3e8f1e93a61724f2",
+     "size": 143547,
+     "type": "image/jpeg"
+    },
+    "F22_1_dep.jpg": {
+     "name": "F22_1_dep.jpg",
+     "blob": "248c7c9675aa45021a9bc6dd56ef7783",
+     "size": 349846,
+     "type": "image/jpeg"
+    }
+   }
+  },
+  "Guides": {
+   "name": "Guides",
+   "tile": "m",
+   "order": [
+    "AI-for-CEO-Style-guide.pdf"
+   ],
+   "files": {
+    "AI-for-CEO-Style-guide.pdf": {
+     "name": "AI-for-CEO-Style-guide.pdf",
+     "blob": "d236d662f48601d99180eb3d62d358f4",
+     "size": 8187574,
+     "type": "application/pdf"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Bluebolt Media (AD)",
+  "at": "2026-11-09T04:00:00Z",
+  "via": "Claude (phiên trên đám mây)",
+  "note": "Một font cho cả video (AD 9/11, trang góp ý dc6): nhóm chữ chính chuyển từ Fraunces sang Wix Madefor Display (tiêu đề 700, câu lớn 600); token type, README mục Chữ, sáu thành phần có chữ chính và trang bìa. Thẻ co theo chữ. Khớp kit dựng phim 0.7.2."
+ }
+}

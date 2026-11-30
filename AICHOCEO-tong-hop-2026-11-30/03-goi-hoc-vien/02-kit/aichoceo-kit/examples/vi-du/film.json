@@ -1,0 +1,10 @@
+{
+  "ten": "vi-du-kit",
+  "mau_nhan": "blue",
+  "chu": "words.json",
+  "canh": [
+    {"id": "C01", "tep": "c01_bao_cao", "tu": "Mỗi tuần", "giu": 0.4},
+    {"id": "C02", "tep": "c02_luong_viec", "tu": "Ở mức cao nhất", "giu": 0.8},
+    {"id": "C03", "tep": "c03_ghi_nho", "tu": "Trước khi giao", "giu": 1.2}
+  ]
+}

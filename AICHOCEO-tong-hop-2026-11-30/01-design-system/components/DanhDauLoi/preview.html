@@ -1,0 +1,14 @@
+<!-- @dsCard group="Minh chứng" height=138 subtitle="Vòng mực đậm, icon cảnh báo, một dòng lý do" -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Wix+Madefor+Display:wght@400..800&display=swap">
+<style>
+html,body{margin:0;background:var(--ground,#f1f3f6)}
+.pv{position:relative;width:100%;overflow:hidden;color:var(--ink,#090d19);font-family:var(--font-sans,'Wix Madefor Display',sans-serif)}
+.stage{position:absolute;left:0;top:0;transform-origin:0 0}
+.cap{position:absolute;font-size:24px;font-weight:600;color:var(--ink-45,rgba(9,13,25,.45));white-space:nowrap;transform:translateX(-50%)}
+.capl{font-size:24px;font-weight:600;color:var(--ink-45,rgba(9,13,25,.45));white-space:nowrap}
+.ring{animation:ve 4s ease-in-out infinite}@keyframes ve{0%{stroke-dashoffset:1}12%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}.wi{animation:nay 4s infinite}@keyframes nay{0%,10%{transform:scale(0)}17%{transform:scale(1.1)}21%,90%{transform:scale(1)}100%{transform:scale(0)}}.why{animation:hien 4s infinite}@keyframes hien{0%,14%{opacity:0;transform:translateY(20px)}26%,90%{opacity:1;transform:none}100%{opacity:0}}@media (prefers-reduced-motion:reduce){.ring,.wi,.why{animation:none;stroke-dashoffset:0}}
+</style>
+<div class="pv"><div class="stage" data-w="960" data-h="260" data-max="0.5" style="width:960px;height:260px"><div style="position:absolute;left:480px;top:130px;width:max-content;transform:translate(-50%,-50%)"><div style="box-sizing:border-box;width:640px;border:3px solid var(--line,#dbddde);border-radius:34px;background:var(--card,#fefffe);padding:36px 40px 40px"><div style="display:flex;align-items:center;gap:14px;font-size:32px;font-weight:600"><span>Chiết khấu trung bình</span><span style="position:relative;display:inline-block;padding:0 12px;margin-left:10px">14%<svg width="120" height="66" viewBox="0 0 120 66" aria-hidden="true" style="position:absolute;left:50%;top:50%;margin:-33px 0 0 -60px;overflow:visible"><path class="ring" d="M60 4 C97 3 117 15 116 33 C115 52 93 63 60 62 C26 61 4 52 4 33 C4 15 26 5 66 6" pathLength="1" fill="none" stroke="#090D19" stroke-width="4" stroke-linecap="round" style="stroke-dasharray:1 2"></path></svg></span><span class="wi" style="display:block;margin-left:18px"><img src="/_blob/b772070f7bf8e56d75223ceed3582ec3" width="48" height="48" alt=""></span></div><div class="why" style="font-size:32px;font-weight:500;color:var(--ink-70,rgba(9,13,25,.7));margin-top:6px">Có thể sai: 340 dòng bị trùng</div></div></div></div></div>
+<script>(function(){var pv=document.querySelector('.pv'),st=pv.querySelector('.stage'),W=+st.dataset.w,H=+st.dataset.h,MAX=+(st.dataset.max||0.5);
+function fit(){var s=Math.min(MAX,pv.clientWidth/W);st.style.transform='scale('+s+')';pv.style.height=Math.ceil(H*s)+'px';}
+fit();window.addEventListener('resize',fit);})();</script>

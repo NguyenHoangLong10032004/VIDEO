@@ -1,0 +1,14 @@
+<!-- @dsCard group="Minh chứng" height=158 subtitle="Dòng giả định trong kết quả của AI" -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Wix+Madefor+Display:wght@400..800&display=swap">
+<style>
+html,body{margin:0;background:var(--ground,#f1f3f6)}
+.pv{position:relative;width:100%;overflow:hidden;color:var(--ink,#090d19);font-family:var(--font-sans,'Wix Madefor Display',sans-serif)}
+.stage{position:absolute;left:0;top:0;transform-origin:0 0}
+.cap{position:absolute;font-size:24px;font-weight:600;color:var(--ink-45,rgba(9,13,25,.45));white-space:nowrap;transform:translateX(-50%)}
+.capl{font-size:24px;font-weight:600;color:var(--ink-45,rgba(9,13,25,.45));white-space:nowrap}
+
+</style>
+<div class="pv"><div class="stage" data-w="960" data-h="300" data-max="0.5" style="width:960px;height:300px"><div style="position:absolute;left:480px;top:150px;width:max-content;transform:translate(-50%,-50%)"><div style="box-sizing:border-box;width:640px;border:3px solid var(--line,#dbddde);border-radius:34px;background:var(--card,#fefffe);padding:36px 40px 46px"><div style="font-size:32px;font-weight:600">Doanh thu +12% nhờ khách mới</div><div style="position:relative;margin-top:62px"><div style="position:absolute;inset:-16px -20px;border:3px dashed var(--ink-45,rgba(9,13,25,.45));border-radius:20px"></div><div style="position:absolute;left:0;top:-42px;background:var(--card,#fefffe);padding:0 10px;font-size:32px;font-weight:600;color:var(--ink-70,rgba(9,13,25,.7))">Giả định</div><div style="position:relative;font-size:32px;font-weight:600">Giá vốn quý IV giữ nguyên</div></div></div></div></div></div>
+<script>(function(){var pv=document.querySelector('.pv'),st=pv.querySelector('.stage'),W=+st.dataset.w,H=+st.dataset.h,MAX=+(st.dataset.max||0.5);
+function fit(){var s=Math.min(MAX,pv.clientWidth/W);st.style.transform='scale('+s+')';pv.style.height=Math.ceil(H*s)+'px';}
+fit();window.addEventListener('resize',fit);})();</script>
